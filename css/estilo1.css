@@ -1,0 +1,18 @@
+h1{
+    border-bottom: 2px solid rgba(0, 0, 0, 0.667);
+
+}
+
+h2{
+     border-bottom: 2px solid rgba(0, 0, 0, 0.667);
+}
+
+#datos{
+    border-top: 4px dotted rgb(0, 0, 0);
+    border-bottom: 4px dotted rgb(0, 0, 0);
+    background-color:chocolate ;
+}
+
+#contenido{
+       border-top: 2px dotted blueviolet; 
+}
